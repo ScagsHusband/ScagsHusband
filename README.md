@@ -52,7 +52,7 @@
 
 🔧╔═════ʚ♡ɞ═════╗🪲
 
-##Interaction list :D
+## Interaction list :D
 
 *ੈ✩‧₊˚༺☆༻*ੈ✩‧₊˚
 
